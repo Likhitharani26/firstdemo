@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<books>
+    <book>
+        <title>1</title>
+        <year>2023</year>
+        <publisher>X</publisher>
+    </book>
+    <book1>
+        <title>2</title>
+        <year>2022</year>
+        <publisher>X</publisher>
+    </book1>
+    <book2>
+        <title>3</title>
+        <year>2025</year>
+        <publisher>Y</publisher>
+    </book2>
+    <book3>
+        <title>4</title>
+        <year>2023</year>
+        <publisher>Y</publisher>
+    </book3>
+    <book4>
+        <title>5</title>
+        <year>2023</year>
+        <publisher>Z</publisher>
+    </book4>
+</books>

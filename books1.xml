@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books1.xsl"?>
+
+<book>
+    <title>Defending the digital World:A Guide to Cybersecurity</title>
+    <author>Priya K.Shrama</author>
+    <publisher>Future Publications</publisher>
+    <year>2024</year>
+
+    <publicationDetails>
+        <isbn>978-93-12345-6789</isbn>
+        <language>English</language>
+        <pages>500</pages>
+    </publicationDetails>
+
+    <content>
+        <chapter>
+            <title>Introduction to CyberSecurity</title>
+            <text>
+               In the modern digital era,data is one of the most valuable assets. 
+               Cybersecurity plays a crucial role in protecting systems, networks, and programs from digital attacks that aim to access, change, or destroy sensitive information.
+            </text>
+        </chapter>
+
+        <chapter>
+            <title>What is CyberSecurity?</title>
+            <text>
+               Cybersecurity involves a set of techniques and technologies designed to safeguard computers, servers, mobile devices, and data from malicious attacks.
+                It includes areas such as network security, information security, and application security.
+            </text>
+        </chapter>
+
+        <chapter>
+            <title>The Future Ahed</title>
+            <text>
+                As technology continues to evolve, cyber threats are becoming more sophisticated. 
+                The future of cybersecurity lies in advanced AI-driven defense systems, ethical hacking, and increased awareness among digital users.
+            </text>
+        </chapter>
+    </content>
+
+    <keywords>
+        <keyword>Cybersecurity</keyword>
+        <keyword>Networking security</keyword>
+        <keyword>Ethinical Hacking</keyword>
+        <keyword>Data Protection</keyword>
+        <keyword>Encryption</keyword>
+        <keyword>Firewall</keyword>
+        <keyword>Information Security</keyword>
+        <keyword>Phishing</keyword>
+        <keyword>Cloud Security</keyword>
+       
+    </keywords>
+</book>

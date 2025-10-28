@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="multichapter.xsl"?>
+
+<bibRecord>
+  <!-- Head: Common info for the entire book -->
+  <head>
+    <title>Modern AI Research Trends</title>
+    <editors>
+      <editor>Dr. Neha </editor>
+      <editor>Dr. Rajesh</editor>
+    </editors>
+    <publisher>Elsevier</publisher>
+    <year>2025</year>
+    <language>English</language>
+    <bookType>Multichapter</bookType>
+  </head>
+
+  <!-- Item info -->
+  <itemInfo>
+    <isbn>978-81-98765-43-2</isbn>
+    <edition>2nd Edition</edition>
+    <pages>300</pages>
+  </itemInfo>
+
+  <!-- Units: Each chapter by different authors -->
+  <units>
+    <unit number="1">
+      <unitInfo>
+        <title>AI in Agriculture</title>
+        <authors>
+          <author>Dr. Meena Patel</author>
+        </authors>
+        <pages>1-40</pages>
+      </unitInfo>
+      <unitContent>
+        <paragraph>AI helps farmers predict crop yields and manage resources efficiently...</paragraph>
+      </unitContent>
+    </unit>
+
+    <unit number="2">
+      <unitInfo>
+        <title>AI for Cybersecurity</title>
+        <authors>
+          <author>Dr. Rohit</author>
+          <author>Dr. Priya</author>
+        </authors>
+        <pages>41-80</pages>
+      </unitInfo>
+      <unitContent>
+        <paragraph>AI plays a vital role in detecting cyber threats in real time...</paragraph>
+      </unitContent>
+    </unit>
+
+    <unit number="3">
+      <unitInfo>
+        <title>AI Ethics and Society</title>
+        <authors>
+          <author>Dr. Kavya</author>
+        </authors>
+        <pages>81-110</pages>
+      </unitInfo>
+      <unitContent>
+        <paragraph>Ethical concerns in AI revolve around privacy, fairness, and transparency...</paragraph>
+      </unitContent>
+    </unit>
+  </units>
+
+  <!-- Tail -->
+  <tail>
+    <references>
+      <reference>IEEE AI Conference 2025</reference>
+      <reference>AI Ethics Journal, Vol. 12</reference>
+    </references>
+    <acknowledgement>The editors appreciate all contributors for their valuable work.</acknowledgement>
+  </tail>
+</bibRecord>
